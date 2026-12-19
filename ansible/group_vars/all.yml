@@ -1,0 +1,15 @@
+---
+cluster_name: devops-lab
+kube_context: "kind-{{ cluster_name }}"
+k8s_namespace: devops-lab
+image_name: devops-lab
+image_tag: "1.0.0"
+bin_dir: "{{ ansible_facts['env']['HOME'] }}/.local/bin"
+kind_version: v0.24.0
+kubectl_version: v1.31.0
+arch_map:
+  x86_64: amd64
+  aarch64: arm64
+  arm64: arm64
+host_arch: "{{ arch_map[ansible_facts['architecture']] | default('amd64') }}"
+host_os: "{{ ansible_facts['system'] | lower }}"
