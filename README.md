@@ -37,7 +37,9 @@ Requires Docker, Python 3.10+, and Linux, macOS or WSL2.
 
 ## What I learned
 
-TODO
+This was my first project that connects Docker, Kubernetes, Ansible and CI/CD, and I built it step by step in WSL2 on Windows. The hardest part was the environment, not the code: Docker Desktop had to be running, my Python virtual environment had to be active, and files saved from Windows had the wrong line endings, which the GitHub Actions pipeline caught for me. Fixing these taught me to read error messages carefully and to let automated checks review my work.
+
+The most interesting part was seeing Kubernetes keep the system in the state I described. When I deleted a pod it started a new one, and a rolling update replaced the pods with no downtime and could be rolled back. With Ansible I learned why idempotent tasks matter, because I could delete the cluster and rebuild everything with one command. Next I want to add monitoring and image scanning, and learn how these tools are used in production.
 
 ## Next improvements
 
