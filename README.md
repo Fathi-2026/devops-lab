@@ -1,5 +1,3 @@
-cd ~/devops-lab
-cat > README.md <<'EOF'
 # DevOps Lab: Docker, Kubernetes, Ansible and CI/CD
 
 ![CI](https://github.com/Fathi-2026/devops-lab/actions/workflows/ci.yml/badge.svg)
@@ -46,4 +44,4 @@ TODO
 - Only rebuild the image in Ansible when the code changes.
 - Add monitoring with Prometheus and Grafana.
 - Add image scanning with Trivy in the pipeline.
-EOF
+
