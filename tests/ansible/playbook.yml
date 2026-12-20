@@ -1,6 +1,0 @@
----
-- name: Provision a local Kubernetes cluster and deploy the app
-  hosts: local
-  gather_facts: true
-  roles:
-    - prerequisites
